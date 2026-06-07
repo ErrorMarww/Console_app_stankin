@@ -40,7 +40,7 @@ void FileManager::run(){
                 }
             }
 
-            else if (arrow == 80){
+            else if (key == 80){
                 if (cursorPosition < static_cast<int> (items.size()) - 1){
                     cursorPosition++;
                 }
