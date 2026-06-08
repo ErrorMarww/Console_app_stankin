@@ -40,12 +40,12 @@ void FileManager::run(){
                 }
             }
 
-            else if (key == 80){
+            else if (arrow == 80){
                 if (cursorPosition < static_cast<int> (items.size()) - 1){
                     cursorPosition++;
                 }
             }
-            else if (key == 83){
+            else if (arrow == 83){
                 if (!items.empty())
                 {
                     fs::path target = items[cursorPosition].path();
